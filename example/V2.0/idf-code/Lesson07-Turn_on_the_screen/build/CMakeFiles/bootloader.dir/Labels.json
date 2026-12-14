@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "G:/P4-V2.0-Course/5inch/idf-code/Lesson07-Turn_on_the_screen/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "G:/P4-V2.0-Course/5inch/idf-code/Lesson07-Turn_on_the_screen/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "G:/P4-V2.0-Course/5inch/idf-code/Lesson07-Turn_on_the_screen/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "G:/P4-V2.0-Course/5inch/idf-code/Lesson07-Turn_on_the_screen/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "G:/P4-V2.0-Course/5inch/idf-code/Lesson07-Turn_on_the_screen/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "G:/P4-V2.0-Course/5inch/idf-code/Lesson07-Turn_on_the_screen/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "G:/P4-V2.0-Course/5inch/idf-code/Lesson07-Turn_on_the_screen/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "G:/P4-V2.0-Course/5inch/idf-code/Lesson07-Turn_on_the_screen/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "G:/P4-V2.0-Course/5inch/idf-code/Lesson07-Turn_on_the_screen/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "G:/P4-V2.0-Course/5inch/idf-code/Lesson07-Turn_on_the_screen/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}
