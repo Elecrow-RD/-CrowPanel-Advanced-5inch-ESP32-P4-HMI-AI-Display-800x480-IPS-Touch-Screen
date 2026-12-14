@@ -1,6 +1,0 @@
-source "E:/CodeX_CcSwitch/ESP-IDF/.espressif/v5.5.4/esp-idf/components/bootloader/Kconfig.projbuild"
-source "E:/CodeX_CcSwitch/ESP-IDF/.espressif/v5.5.4/esp-idf/components/esp_app_format/Kconfig.projbuild"
-source "E:/CodeX_CcSwitch/ESP-IDF/.espressif/v5.5.4/esp-idf/components/esp_rom/Kconfig.projbuild"
-source "E:/CodeX_CcSwitch/ESP-IDF/.espressif/v5.5.4/esp-idf/components/esptool_py/Kconfig.projbuild"
-source "E:/CodeX_CcSwitch/ESP-IDF/.espressif/v5.5.4/esp-idf/components/partition_table/Kconfig.projbuild"
-source "G:/P4-V2.0-Course/5inch/idf-code/Lesson17-Wi-Fi_function/ESP32_P4-softap_sta/main/Kconfig.projbuild"
