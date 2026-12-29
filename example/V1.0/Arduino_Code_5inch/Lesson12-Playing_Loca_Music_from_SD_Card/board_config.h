@@ -36,5 +36,5 @@
 #define AUDIO_GPIO_SDATA        (23)    // GPIO pin number for SDATA (Serial Data of I2S)
 
 #define MIC_GPIO_CLK            (24)    // GPIO pin number for microphone BCLK (Bit Clock of PDM)
-#define MIC_GPIO_SDIN           (26)    // GPIO pin number for microphone SDIN (Serial Data of PDM)
+#define MIC_GPIO_SDIN           (25)    // GPIO pin number for microphone SDIN (Serial Data of PDM)
 /*********************** Pin define ***********************/
