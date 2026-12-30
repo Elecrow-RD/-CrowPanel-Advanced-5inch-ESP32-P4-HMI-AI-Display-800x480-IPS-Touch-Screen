@@ -1,5 +1,4 @@
 import machine
-from machine import Pin
 import time
 import sys
 import os
@@ -12,7 +11,6 @@ import uos
 SD_CLK_PIN = 43
 SD_CMD_PIN = 44
 SD_D0_PIN = 39
-SD_POWER_PIN = 38
 SD_WIDTH = 1
 
 SD_MOUNT_POINT = "/sd"
@@ -27,19 +25,6 @@ def get_file_size_str(size_bytes):
             return f"{size_bytes:.2f} {unit}"
         size_bytes /= 1024.0
     return f"{size_bytes:.2f} TB"
-
-
-def sd_power_on():
-    """Turn on SD card power"""
-    try:
-        power = Pin(SD_POWER_PIN, Pin.OUT, value=1)
-        power.value(1)
-        time.sleep_ms(200)
-        print(f"SD card power ON (GPIO{SD_POWER_PIN})")
-        return True
-    except Exception as e:
-        print(f"SD power control skipped: {e}")
-        return True
 
 
 def init_sd_card_sdio():
@@ -61,8 +46,6 @@ def init_sd_card_sdio():
         return True
     except OSError:
         pass
-    
-    sd_power_on()
     
     try:
         sd = machine.SDCard(slot=0, width=SD_WIDTH, freq=20000000)
