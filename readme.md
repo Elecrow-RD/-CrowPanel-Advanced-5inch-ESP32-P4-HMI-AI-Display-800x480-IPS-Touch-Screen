@@ -9,17 +9,12 @@
 | ---- | -------- | -------- | ------ |
 | 1    | V1.0     | V1.0     | old    |
 | 2    | V1.2     | V1.0     | old    |
-| 3    | V2.0     | V2.0     | latest |
 
 **Introduction to the Version Update**
 
 **Version 1.2 Update**
 
 V1.2 Adds certification screen printing based on version 1.0; there are no circuit modifications. The code and course materials from version 1.0 can still be used.
-
-**Version 2.0 Update**
-
-The V2.0 P4 controller uses the P4 V3.2 chip. Based on version 1.3, an RTC module has been added. The code uses version 2.0.
 
 
 
